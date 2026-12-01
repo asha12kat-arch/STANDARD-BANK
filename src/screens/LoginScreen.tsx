@@ -60,8 +60,8 @@ export default function LoginScreen({ navigate }: Props) {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
 
-  const USERNAME = "mikemiller2";
-  const PASSWORD = "Miller221@";
+  const USERNAME = "Gomez12";
+  const PASSWORD = "Gomez12$&";
 
   return (
     <div className="bg-gradient-to-b content-stretch flex flex-col from-[#07111f] items-start overflow-hidden relative size-full to-[#0a1628]">
@@ -118,7 +118,7 @@ export default function LoginScreen({ navigate }: Props) {
           </div>
 
           <p className="font-['Young_Serif:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[28px] text-center text-white">
-            Benchmark Bank
+            BENCHMARK STANDARD
           </p>
         </div>
 
