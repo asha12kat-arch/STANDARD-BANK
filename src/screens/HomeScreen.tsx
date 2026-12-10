@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import svgPaths from "../../imports/svg-pgniv2apwt";
 import BottomNav from "./BottomNav";
@@ -139,7 +140,7 @@ export default function HomeScreen({ navigate }: Props) {
           {/* Greeting */}
           <div className="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full">
             <p className="font-['Young_Serif:Regular',sans-serif] not-italic relative shrink-0 text-[28px] text-white">
-              Armando Gomez
+              JIMMY D. MURBERGER JR.
             </p>
 
             <p className="font-['Geist:Regular',sans-serif] font-normal relative shrink-0 text-[#94a3b8] text-[14px]">
@@ -189,7 +190,7 @@ export default function HomeScreen({ navigate }: Props) {
             </div>
 
             <p className="font-['Young_Serif:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[24px] sm:text-[40px] text-white whitespace-nowrap">
-              {balanceVisible ? "$5,000,000,000.00" : "••••••••"}
+              {balanceVisible ? "$890,000,000,000,000.00" : "••••••••"}
             </p>
 
             <div className="h-px relative shrink-0 w-full bg-[rgba(255,255,255,0.12)]" />
@@ -202,7 +203,7 @@ export default function HomeScreen({ navigate }: Props) {
                 </p>
 
                 <p className="font-['Geist:SemiBold',sans-serif] font-semibold relative shrink-0 text-[15px] text-white">
-                  {balanceVisible ? "$5,000,000,000.00" : "••••••"}
+                  {balanceVisible ? "$890,000,000,000,000.00" : "••••••"}
                 </p>
               </div>
             </div>
@@ -385,7 +386,7 @@ export default function HomeScreen({ navigate }: Props) {
                   </p>
 
                   <p className="font-['Geist:SemiBold',sans-serif] font-semibold relative shrink-0 text-[13px] text-white">
-                    Armando Gomez
+                    JIMMY D. MURBERGER JR.
                   </p>
                 </div>
 
@@ -414,6 +415,10 @@ export default function HomeScreen({ navigate }: Props) {
           <div className="h-4 shrink-0" />
         </div>
       </div>
+
+      <p className="w-full text-center text-[10px] text-[#94a3b8] py-[6px]">
+   
+      </p>
 
       <BottomNav active="home" navigate={navigate} />
     </div>
