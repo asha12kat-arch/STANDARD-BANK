@@ -55,7 +55,7 @@ export default function CardsScreen({ navigate }: Props) {
                   </p>
 
                   <p className="font-['Geist:SemiBold',sans-serif] font-semibold leading-[normal] relative shrink-0 text-[13px] text-white">
-                    Armando Gomez
+                    JIMMY D. MURBERGER JR.
                   </p>
                 </div>
 
@@ -178,6 +178,10 @@ export default function CardsScreen({ navigate }: Props) {
               No verified transactions available.
             </p>
           </div>
+
+          <p className="font-['Geist:Regular',sans-serif] text-[#64748b] text-[10px] text-center w-full">
+            
+          </p>
 
           <div className="h-4 shrink-0" />
         </div>
