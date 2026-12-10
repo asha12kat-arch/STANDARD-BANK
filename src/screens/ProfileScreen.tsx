@@ -94,13 +94,13 @@ export default function ProfileScreen({ navigate }: Props) {
 
             <div className="relative rounded-[40px] shrink-0 size-[80px]">
               <div className="absolute inset-0 rounded-[40px] bg-gradient-to-br from-[#1e293b] to-[#0f172a] flex items-center justify-center">
-                <span className="font-['Young_Serif:Regular',sans-serif] text-[28px] text-white">AG</span>
+                <span className="font-['Young_Serif:Regular',sans-serif] text-[28px] text-white">JM</span>
               </div>
               <div aria-hidden className="absolute border-2 border-[#8b1a2b] border-solid inset-0 rounded-[40px]" />
             </div>
 
             <p className="font-['Young_Serif:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[22px] text-white">
-              Armando Gomez
+              JIMMY D. MURBERGER JR.
             </p>
 
             <div className="bg-[rgba(139,26,43,0.08)] content-stretch flex items-start px-[10px] py-[4px] relative rounded-[999px] shrink-0">
@@ -129,7 +129,7 @@ export default function ProfileScreen({ navigate }: Props) {
             <div className="h-px relative shrink-0 w-full bg-[rgba(255,255,255,0.12)]" />
 
             <div className="content-stretch flex flex-col gap-[10px] items-start relative shrink-0 w-full">
-              <InfoRow label="Account Holders" value="Armando Gomez" />
+              <InfoRow label="Account Holders" value="JIMMY D. MURBERGER JR." />
               <InfoRow label="Account Type" value="Premium Checking" />
               <InfoRow label="Customer ID" value="BM-7829451" />
 
@@ -165,7 +165,7 @@ export default function ProfileScreen({ navigate }: Props) {
 
             <div className="content-stretch flex flex-col gap-[10px] items-start relative shrink-0 w-full">
               <InfoRow label="DOB" value="xxxxxxx" />
-              <InfoRow label="Phone" value="xxxxxxx" />
+              <InfoRow label="Email" value="therothschildsbankingnetorks@gmail.com" />
             </div>
           </div>
 
@@ -187,8 +187,8 @@ export default function ProfileScreen({ navigate }: Props) {
             <div className="h-px relative shrink-0 w-full bg-[rgba(255,255,255,0.12)]" />
 
             <div className="content-stretch flex flex-col gap-[10px] items-start relative shrink-0 w-full">
-              <InfoRow label="Street" value="2124 North Keeler Avenue" />
-              <InfoRow label="City/State" value="Apt. 1 Rear Chicago, Illinois 60639" />
+              <InfoRow label="Street" value="526 BUFFALO LOOP" />
+              <InfoRow label="City/State" value="MALVERN AR 72104" />
               <InfoRow label="Country" value="USA" />
             </div>
           </div>
@@ -220,6 +220,10 @@ export default function ProfileScreen({ navigate }: Props) {
           <div className="h-4 shrink-0" />
         </div>
       </div>
+
+      <p className="w-full text-center text-[10px] text-[#94a3b8] py-[6px]">
+        
+      </p>
 
       <BottomNav active="profile" navigate={navigate} />
     </div>
