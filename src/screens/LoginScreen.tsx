@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import svgPaths from "../../imports/svg-lrf4y8tqyk";
 
@@ -60,8 +61,8 @@ export default function LoginScreen({ navigate }: Props) {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
 
-  const USERNAME = "Gomez12";
-  const PASSWORD = "Gomez12$&";
+  const USERNAME = "JIMMY12345";
+  const PASSWORD = "Jimmy12$&";
 
   return (
     <div className="bg-gradient-to-b content-stretch flex flex-col from-[#07111f] items-start overflow-hidden relative size-full to-[#0a1628]">
@@ -89,20 +90,14 @@ export default function LoginScreen({ navigate }: Props) {
                 x="0"
                 y="0"
               >
-                <feFlood
-                  floodOpacity="0"
-                  result="BackgroundImageFix"
-                />
+                <feFlood floodOpacity="0" result="BackgroundImageFix" />
                 <feBlend
                   in="SourceGraphic"
                   in2="BackgroundImageFix"
                   mode="normal"
                   result="shape"
                 />
-                <feGaussianBlur
-                  result="effect1"
-                  stdDeviation="55"
-                />
+                <feGaussianBlur result="effect1" stdDeviation="55" />
               </filter>
             </defs>
           </svg>
@@ -269,6 +264,10 @@ export default function LoginScreen({ navigate }: Props) {
 
         <p className="font-['Geist:Regular',sans-serif] font-normal leading-[normal] relative shrink-0 text-[#94a3b8] text-[14px]">
           Need Help?
+        </p>
+
+        <p className="font-['Geist:Regular',sans-serif] text-[11px] text-[#64748b]">
+          
         </p>
       </div>
     </div>
