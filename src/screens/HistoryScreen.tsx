@@ -6,7 +6,7 @@ interface Props {
 const TRANSACTIONS = [
   {
     id: "1",
-    merchant: "M Zuckerberg",
+    merchant: "Mobile Deposit",
     category: "Deposit",
     date: "2026",
     amount: 40007291,
