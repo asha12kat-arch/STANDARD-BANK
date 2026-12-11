@@ -1,3 +1,4 @@
+
 interface Props {
   navigate: (screen: string) => void;
 }
@@ -200,6 +201,10 @@ export default function HistoryScreen({ navigate }: Props) {
               </div>
             ))}
           </div>
+
+          <p className="font-['Geist:Regular',sans-serif] text-[#64748b] text-[10px] text-center w-full">
+            
+          </p>
 
           <div className="h-4 shrink-0" />
         </div>
