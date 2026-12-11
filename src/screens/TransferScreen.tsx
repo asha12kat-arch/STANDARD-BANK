@@ -13,10 +13,15 @@ interface Props {
 }
 
 const RECIPIENTS = [
-  { id: "1", name: "Armando Gomez", initials: "AG", account: "••••2853" },
+  { id: "1", name: "Jimmy Murberger", initials: "JM", account: "••••2853" },
 ];
 
-const AVAILABLE_BALANCE = 5000000000;
+const AVAILABLE_BALANCE = 890000000000000;
+
+const FORMATTED_BALANCE = AVAILABLE_BALANCE.toLocaleString("en-US", {
+  minimumFractionDigits: 2,
+  maximumFractionDigits: 2,
+});
 
 export default function TransferScreen({ navigate }: Props) {
   const [recipient, setRecipient] = useState("");
@@ -171,11 +176,11 @@ export default function TransferScreen({ navigate }: Props) {
 
               <div className="content-stretch flex flex-col gap-[2px] items-start relative shrink-0">
                 <p className="font-['Geist:SemiBold',sans-serif] font-semibold relative shrink-0 text-[15px] text-white">
-                  Armando Gomez
+                  JIMMY D. MURBERGER JR.
                 </p>
 
                 <p className="font-['Geist:Regular',sans-serif] font-normal relative shrink-0 text-[#94a3b8] text-[13px] whitespace-nowrap">
-                 Available balance: $5,000,000,000.00
+                  Available balance: ${FORMATTED_BALANCE}
                 </p>
               </div>
             </div>
@@ -353,8 +358,7 @@ export default function TransferScreen({ navigate }: Props) {
                 role="alert"
                 className="font-['Geist:Medium',sans-serif] text-[13px] text-[#f87171]"
               >
-                Amount exceeds the displayed balance of
-                $5,000,000,000.00.
+                Amount exceeds the displayed balance of ${FORMATTED_BALANCE}.
               </p>
             )}
 
@@ -409,6 +413,10 @@ export default function TransferScreen({ navigate }: Props) {
               </p>
             )}
           </button>
+
+          <p className="font-['Geist:Regular',sans-serif] text-[11px] text-[#64748b] text-center w-full">
+            
+          </p>
 
           <div className="h-4 shrink-0" />
         </div>
