@@ -113,7 +113,7 @@ export default function LoginScreen({ navigate }: Props) {
           </div>
 
           <p className="font-['Young_Serif:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[28px] text-center text-white">
-            BENCHMARK STANDARD
+            HOV FEDERATION
           </p>
         </div>
 
