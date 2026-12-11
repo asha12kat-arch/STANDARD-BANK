@@ -114,7 +114,7 @@ export default function TransferScreen({ navigate }: Props) {
               <div className="bg-[#8b1a2b] relative rounded-[10px] shrink-0 size-[32px]" />
 
               <p className="font-['Young_Serif:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[18px] text-white">
-                Benchmark
+                HOV FEDERATION
               </p>
             </div>
           </div>
