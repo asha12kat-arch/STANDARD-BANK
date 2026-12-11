@@ -276,7 +276,7 @@ export default function TransferReviewScreen({ navigate, data }: Props) {
             </svg>
 
             <p className="font-['Geist:Regular',sans-serif] font-normal leading-[1.4] relative min-w-0 flex-1 text-[#94a3b8] text-[12px]">
-              This transfer is protected by Benchmark Bank security
+              This transfer is protected by HOV FEDERATION security
               protocols.
             </p>
           </div>
