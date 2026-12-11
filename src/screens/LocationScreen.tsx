@@ -1,3 +1,4 @@
+
 import BottomNav from "./BottomNav";
 
 interface Props {
@@ -5,9 +6,9 @@ interface Props {
 }
 
 const ATM_LOCATIONS = [
-  { id: "1", name: "Benchmark Bank — Downtown", address: "120 Main St, Helena, MT 59601", distance: "0.3 mi", hours: "24/7", services: ["ATM", "Cash Deposit"] },
-  { id: "2", name: "Benchmark Bank — Midtown", address: "442 Broadway Ave, Helena, MT 59602", distance: "1.1 mi", hours: "Mon–Fri 9am–5pm", services: ["ATM", "Teller", "Safe Deposit"] },
-  { id: "3", name: "Benchmark Bank — East Side", address: "865 Helena Blvd, Helena, MT 59603", distance: "2.4 mi", hours: "24/7", services: ["ATM"] },
+  { id: "1", name: "HOV FEDERATION — Downtown", address: "120 Main St, Helena, MT 59601", distance: "0.3 mi", hours: "24/7", services: ["ATM", "Cash Deposit"] },
+  { id: "2", name: "HOV FEDERATION — Midtown", address: "442 Broadway Ave, Helena, MT 59602", distance: "1.1 mi", hours: "Mon–Fri 9am–5pm", services: ["ATM", "Teller", "Safe Deposit"] },
+  { id: "3", name: "HOV FEDERATION — East Side", address: "865 Helena Blvd, Helena, MT 59603", distance: "2.4 mi", hours: "24/7", services: ["ATM"] },
   { id: "4", name: "Partner ATM — ShopMart", address: "3200 Commerce Drive, Helena, MT 59601", distance: "3.0 mi", hours: "Store hours", services: ["ATM"] },
 ];
 
@@ -21,7 +22,7 @@ export default function LocationScreen({ navigate }: Props) {
           <div className="content-stretch flex items-center justify-between py-[12px] relative shrink-0 w-full">
             <div className="content-stretch flex gap-[8px] items-center relative shrink-0">
               <div className="bg-[#8b1a2b] relative rounded-[10px] shrink-0 size-[32px]" />
-              <p className="font-['Young_Serif:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[18px] text-white">Benchmark</p>
+              <p className="font-['Young_Serif:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[18px] text-white">HOV FEDERATION</p>
             </div>
           </div>
 
@@ -133,6 +134,10 @@ export default function LocationScreen({ navigate }: Props) {
               </div>
             ))}
           </div>
+
+          <p className="font-['Geist:Regular',sans-serif] text-[11px] text-[#64748b] text-center w-full leading-[1.5]">
+            
+          </p>
 
           <div className="h-4 shrink-0" />
         </div>
