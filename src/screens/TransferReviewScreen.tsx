@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 
 interface TransferData {
@@ -11,7 +12,12 @@ interface Props {
   data: TransferData;
 }
 
-const AVAILABLE_BALANCE = 40007291;
+const AVAILABLE_BALANCE = 890000000000000;
+
+const FORMATTED_BALANCE = AVAILABLE_BALANCE.toLocaleString("en-US", {
+  minimumFractionDigits: 2,
+  maximumFractionDigits: 2,
+});
 
 export default function TransferReviewScreen({ navigate, data }: Props) {
   const { recipient, amount, memo } = data;
@@ -175,7 +181,7 @@ export default function TransferReviewScreen({ navigate, data }: Props) {
             <div className="h-px relative shrink-0 w-full bg-[rgba(255,255,255,0.12)]" />
 
             {[
-              { label: "From", value: "Michael Miller" },
+              { label: "From", value: "JIMMY D. MURBERGER JR." },
               {
                 label: "To",
                 value: `${recipient.name} (${recipient.account})`,
@@ -222,12 +228,12 @@ export default function TransferReviewScreen({ navigate, data }: Props) {
             >
               <p className="font-['Geist:Medium',sans-serif] text-[13px] text-[#f87171]">
                 Insufficient funds. This transfer exceeds the
-                $40,007,291.00 available balance and cannot be completed.
+                $890,000,000,000,000 available balance and cannot be completed.
               </p>
             </div>
           )}
 
-          {/* Activation State */}
+          {/* Transfer Unavailable */}
           {transferUnavailable && (
             <div
               role="alert"
@@ -237,7 +243,7 @@ export default function TransferReviewScreen({ navigate, data }: Props) {
               }}
             >
               <p className="font-['Geist:Medium',sans-serif] text-[13px] text-[#f87171]">
-                An activation fee is required to be paid before the transfer can be successfully processed and completed.
+                An activation fee of $15,000 must be paid before the transfer can be successfully processed and completed.
               </p>
             </div>
           )}
@@ -300,6 +306,10 @@ export default function TransferReviewScreen({ navigate, data }: Props) {
               Cancel
             </p>
           </button>
+
+          <p className="font-['Geist:Regular',sans-serif] text-[11px] text-[#64748b] text-center w-full">
+            
+          </p>
 
           <div className="h-4 shrink-0" />
         </div>
