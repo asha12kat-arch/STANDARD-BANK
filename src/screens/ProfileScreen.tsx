@@ -80,7 +80,7 @@ export default function ProfileScreen({ navigate }: Props) {
             <div className="content-stretch flex gap-[12px] items-center relative shrink-0">
               <BackButton navigate={navigate} />
               <p className="font-['Young_Serif:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[20px] text-white">
-                {`BENCHMARK STANDARD Profile`}
+                {`HOV FEDERATION Profile`}
               </p>
             </div>
           </div>
